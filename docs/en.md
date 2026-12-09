@@ -78,3 +78,5 @@ controller** button succeeds (it tries once, never sooner than the interval).
   of the Yardian API stops it (unknown). If it does not, you see "sent,
   without confirmation", then 3 resends: stop it from the Yardian app.
 - No schedules, no scene actions or widget yet.
+
+Yardian and its logo are trademarks of Aeon Matrix, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Aeon Matrix, Inc..

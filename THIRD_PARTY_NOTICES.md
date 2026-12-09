@@ -51,3 +51,5 @@ authors.
 gladys-opengarage), `src/yardian/http.js` and the structure of `src/app.js`
 (adapted from gladys-opengarage) come from integrations of the same author,
 under the Apache License 2.0 of this repository.
+
+Yardian and its logo are trademarks of Aeon Matrix, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Aeon Matrix, Inc..

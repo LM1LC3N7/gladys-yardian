@@ -31,6 +31,7 @@
 
 ## Decisions
 
+- **Logo (2026-12-09)**: official logo taken from the header of https://www.yardian.com (webp converted to PNG, unmodified); /press/ offers a media kit (asks to link the logo back to yardian.com when used on a website or app: the README links the service), /terms-of-service/ has only a general clause; holder Aeon Matrix, Inc. read on /press/. Trademark notice added.
 - Version 0.1.0 set by hand in package.json, package-lock.json, the manifest
   and the `docker_image` tag; the first Release (patch) gives 0.1.1.
 - Reference ported: pyyardian 1.4.2 (MIT, Aeon Matrix, the manufacturer; the

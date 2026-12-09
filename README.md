@@ -35,3 +35,5 @@ See [CLAUDE.md](CLAUDE.md) for the architecture and the rules, and
 ## License
 
 Apache-2.0. Third-party notices: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Yardian and its logo are trademarks of Aeon Matrix, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Aeon Matrix, Inc..

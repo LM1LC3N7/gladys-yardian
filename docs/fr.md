@@ -90,3 +90,5 @@ vite que l'intervalle).
   sans confirmation », puis 3 renvois : arrêtez-le depuis l'application
   Yardian.
 - Pas encore de programmes, d'actions de scène ni de widget.
+
+Yardian et son logo sont des marques de Aeon Matrix, Inc.. Cette intégration est non officielle, sans lien avec Aeon Matrix, Inc. ni approuvée par Aeon Matrix, Inc..
